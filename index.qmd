@@ -18,13 +18,14 @@ about: # https://quarto.org/docs/websites/website-about.html
 
 # About Me
 
-I’m Daniel, a Colombian development economist with five years of experience in applied research and data analysis for public policy. My work focuses on human development and social protection, especially health, early childhood and youth, and violence prevention.
+I am Daniel, a Colombian development economist with five years of experience in applied research and data analysis for public policy. My work centers on human development and social protection, especially health, childhood and adolescence, and violence prevention.
 
-Much of this experience comes from the [IMAGINA Research Center](https://imagina.uniandes.edu.co/) at Universidad de los Andes, where I collaborate with research teams, civil society organizations, and government partners.
+At the [IMAGINA Research Center](https://imagina.uniandes.edu.co/), Universidad de los Andes, I am co-authoring two studies on childhood adversity in Colombia. One examines the transmission of adverse experiences from caregivers to children, while the other assesses the prevalence and measurement of adversity among adolescents and young adults using public services in Bogotá. I manage data and estimate mediation and structural equation models.
 
-I have supported randomized evaluations from instrument design to analysis, including a pre-registered trial on violence detection and social norms. I have conducted impact evaluations and developed theories of change and indicator systems for social policy monitoring, such as the system the NiñezYA coalition uses to track childhood and adolescence in Colombia.
+I supported the design and implementation of a pre-registered randomized trial on violence detection and social norms, working on questionnaire design and regression analysis. I have also contributed to two public data tools: [SIYA](https://ninezya.org/siya/), used by the NiñezYA coalition to track childhood and adolescence in Colombia, and an [interactive tool](https://imagina.uniandes.edu.co/especiales/prevalence-csea/) on child sexual exploitation and abuse using survey data from 17 countries.
 
-Using Stata, R, Python, and SQL, I write clean, well-documented code to manage and analyze large administrative and survey datasets, estimate econometric models, and build Power BI dashboards. More recently, I have built pipelines with large language models to classify and summarize large volumes of policy documents.
+In 2025 and early 2026, I worked with the Bogotá District Government to evaluate 51 district social policies. I extracted administrative data, harmonized household survey data, and developed a Python pipeline that uses large language models to classify and summarize policy documents. I also facilitated workshops with government and civil society to translate findings into policy recommendations.
 
-I prioritize analyses that are transparent, reproducible, and easy to understand. I’m currently completing an M.A. in Economics at Universidad de los Andes.
+Previously, as a research analyst at Universidad de los Andes, I developed a theory of change and conducted a cost-effectiveness analysis for the Juanfe Foundation. For Fundación Éxito, I extracted and cleaned administrative data and helped build indicators behind a [maternal and child health dashboard](https://imagina.uniandes.edu.co/especiales/maternoinfantil/) covering municipalities across Colombia. As part of a Colombian team, I also analyzed data from the Violence Against Children and Youth Surveys, sponsored by the CDC and USAID.
 
+I work primarily in Stata, R, Python, and SQL, and I document my code so that others can check and reuse it. I hold B.A. degrees in Economics and in Government and Public Affairs, and I am completing an M.A. in Economics at Universidad de los Andes.
