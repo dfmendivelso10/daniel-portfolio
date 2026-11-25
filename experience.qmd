@@ -17,7 +17,7 @@ I'm currently a **Research Professional at the [IMAGINA Research Center](https:/
 
 - **Research Professional**\
   *IMAGINA Research Center, Universidad de los Andes \| Jun 2023 – Present*\
-  Co-lead a **pre-registered randomized trial** on violence detection and social norms, from questionnaire design and SurveyCTO data integration to regression analysis in R and Stata. Build and maintain the **SIYA indicator system** for childhood and adolescence, and manage large administrative health databases (**50M+ records**), reconciling indicators against source and documenting the full pipeline for reuse.
+  Contributed to the design and implementation of a **pre-registered randomized trial** on violence detection and social norms, from questionnaire design and SurveyCTO data integration to regression analysis in R and Stata. Build and maintain the **SIYA indicator system** for childhood and adolescence, and manage large administrative health databases (**50M+ records**), reconciling indicators against source and documenting the full pipeline for reuse.
 
 - **Policy Data Analyst and Consultant**\
   *Secretaría de Integración Social, Bogotá District Government \| Jun 2025 – Feb 2026*\
@@ -25,7 +25,7 @@ I'm currently a **Research Professional at the [IMAGINA Research Center](https:/
 
 - **Research Analyst**\
   *Vice-Presidency of Research & Creation, Universidad de los Andes \| Mar 2022 – May 2023*\
-  Developed a **theory of change, KPI framework, and cost-effectiveness analysis** for a social development program, and designed a maternal and child health dashboard tracking 22+ indicators across 1,101 municipalities. Coded, cleaned, and harmonized **Violence Against Children and Youth Surveys (VACS)** data across 17 countries as part of the Colombian team for the CDC- and USAID-sponsored study.
+  Developed a **theory of change, KPI framework, and cost-effectiveness analysis** for a social development program, and helped build the 22+ indicators behind a maternal and child health dashboard covering 1,101 municipalities. Coded, cleaned, and harmonized **Violence Against Children and Youth Surveys (VACS)** data across 17 countries as part of the Colombian team for the CDC- and USAID-sponsored study.
 
 - **Research Assistant Intern**\
   *Alberto Lleras Camargo School of Government, Universidad de los Andes \| Aug 2021 – Feb 2022*\
