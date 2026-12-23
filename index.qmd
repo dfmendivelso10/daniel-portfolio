@@ -1,6 +1,6 @@
 ---
 title: "Daniel Fernando Mendivelso"
-subtitle: "Research Professional, IMAGINA Research Center – Universidad de los Andes"
+subtitle: "Graduate Research Assistant, IMAGINA Research Center – Universidad de los Andes"
 image: profile.jpg
 image-alt: "Photo of Daniel Mendivelso"
 about: # https://quarto.org/docs/websites/website-about.html
@@ -18,7 +18,7 @@ about: # https://quarto.org/docs/websites/website-about.html
 
 # About Me
 
-I am Daniel, a Colombian development economist with five years of experience in applied research and data analysis for public policy. My focus is on human development and social protection, particularly in health, childhood and adolescence, and violence prevention.
+I am Daniel, a Colombian development economist with five years of experience in applied research and data analysis for public policy. Since 2021, most of my work has focused on children: measuring violence and adversity, tracking child well-being, and evaluating the policies that serve them.
 
 At the [IMAGINA Research Center](https://imagina.uniandes.edu.co/) at Universidad de los Andes, I am co-authoring two studies on childhood adversity in Colombia and have contributed to the design and implementation of a pre-registered randomized trial on violence detection and social norms. I have also collaborated with the Bogotá District Government to evaluate social policies, applying large language models to classify and summarize policy documents.
 

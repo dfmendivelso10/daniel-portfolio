@@ -2,7 +2,7 @@
 title: "Experience & Education"
 ---
 
-I'm currently a **Research Professional at the [IMAGINA Research Center](https://imagina.uniandes.edu.co/), Universidad de los Andes**, where I conduct applied research on **childhood, health, and violence prevention**, from study design and data-collection instruments to analysis and policy briefs for decision-makers.
+I'm currently a **Graduate Research Assistant at the [IMAGINA Research Center](https://imagina.uniandes.edu.co/), Universidad de los Andes**, where I conduct applied research on **childhood, health, and violence prevention**, from study design and data-collection instruments to analysis and policy briefs for decision-makers.
 
 ## What I Do
 
@@ -15,20 +15,20 @@ I'm currently a **Research Professional at the [IMAGINA Research Center](https:/
 
 ## Experience
 
-- **Research Professional**\
-  *IMAGINA Research Center, Universidad de los Andes \| Jun 2023 – Present*\
-  Contributed to the design and implementation of a **pre-registered randomized trial** on violence detection and social norms, from questionnaire design and SurveyCTO data integration to regression analysis in R and Stata. Build and maintain the **SIYA indicator system** for childhood and adolescence, and manage large administrative health databases (**50M+ records**), reconciling indicators against source and documenting the full pipeline for reuse.
+- **Graduate Research Assistant**\
+  *IMAGINA Research Center, Universidad de los Andes \| Jul 2023 – Present*\
+  Contributed to the design and implementation of a **pre-registered randomized trial** on violence detection and social norms, from questionnaire design and SurveyCTO data integration to regression analysis in R and Stata. Build and maintain the **SIYA indicator system** for childhood and adolescence, and manage large administrative health databases (**50M+ records**), reconciling indicators against source and documenting the full pipeline for reuse. Co-authored two working papers on childhood adversity in Colombia, co-developed an interactive data tool on child sexual exploitation and abuse across 17 countries, and prepared the Colombia codebook and documentation for a three-country behavioral experiment.
 
-- **Policy Data Analyst and Consultant**\
+- **Consultant**\
   *Secretaría de Integración Social, Bogotá District Government \| Jun 2025 – Feb 2026*\
-  Led a team of 4–6 professionals to review the **theories of change and indicators for 51 district social policies**. Built Python pipelines using **large language models** and text analysis to classify and summarize policy documents, identify overlaps across 719 service products, and develop **Power BI dashboards** to monitor 55 service lines.
+  Led a team of 4–6 professionals to review the **theories of change and indicators for 51 district social policies**. Built Python pipelines using **large language models** and text analysis to classify and summarize policy documents, identify overlaps across 719 service products, and develop **Power BI dashboards** to monitor 55 service lines. Harmonized 14 years of household survey microdata (GEIH, ENCV, and EM, 2011–2024) in Stata.
 
-- **Research Analyst**\
+- **Research Assistant**\
   *Vice-Presidency of Research & Creation, Universidad de los Andes \| Mar 2022 – May 2023*\
   Developed a **theory of change, KPI framework, and cost-effectiveness analysis** for a social development program, and helped build the 22+ indicators behind a maternal and child health dashboard covering 1,101 municipalities. Coded, cleaned, and harmonized **Violence Against Children and Youth Surveys (VACS)** data across 17 countries as part of the Colombian team for the CDC- and USAID-sponsored study.
 
-- **Research Assistant Intern**\
-  *Alberto Lleras Camargo School of Government, Universidad de los Andes \| Aug 2021 – Feb 2022*\
+- **Research Assistant Internship**\
+  *Alberto Lleras Camargo School of Government, Universidad de los Andes \| Aug 2021 – Jan 2022*\
   Synthesized evidence through **literature reviews** and qualitative data analysis on teenage pregnancy, child protection, and violence against children and women.
 
 ## Teaching
@@ -39,7 +39,7 @@ I'm currently a **Research Professional at the [IMAGINA Research Center](https:/
 ## Education
 
 -   **M.A. in Economics**\
-    Universidad de los Andes \| Bogotá, Colombia \| *Expected 2026*\
+    Universidad de los Andes \| Bogotá, Colombia \| *In progress*\
     *Coursework in Big Data & Machine Learning and Topics in AI & Economics*
 
 -   **B.A. in Economics**\
